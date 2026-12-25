@@ -1,0 +1,230 @@
+{
+  "name": "Abrar Auto",
+  "tagline": {
+    "fr": "Voitures d’occasion",
+    "en": "Used cars",
+    "ar": "سيارات مستعملة"
+  },
+  "whatsappNumber": "+212701146769",
+  "phone": "+212 701 146 769",
+  "address": {
+    "fr": "24 avenue des Orangers, quartier Abrar (adresse fictive)",
+    "en": "24 avenue des Orangers, Abrar district (sample address)",
+    "ar": "24 شارع البرتقال، حي أبرار (عنوان وهمي)"
+  },
+  "hours": {
+    "open": "09:00",
+    "close": "19:00",
+    "closedDays": [
+      7
+    ],
+    "timeZone": "Africa/Casablanca"
+  },
+  "colors": {
+    "bg": "#f2f5f9",
+    "card": "#ffffff",
+    "ink": "#16222f",
+    "muted": "#4e5f75",
+    "line": "#d7dfe9",
+    "accent": "#1c5d99",
+    "onaccent": "#ffffff"
+  },
+  "darkColors": {
+    "bg": "#18222f",
+    "card": "#202c3c",
+    "ink": "#eef4fa",
+    "muted": "#a9bacd",
+    "line": "#34465e",
+    "accent": "#bfe0ff",
+    "onaccent": "#10202f"
+  },
+  "bodies": {
+    "city": {
+      "fr": "Citadine",
+      "en": "City car",
+      "ar": "سيارة صغيرة"
+    },
+    "sedan": {
+      "fr": "Berline",
+      "en": "Saloon",
+      "ar": "سيدان"
+    },
+    "suv": {
+      "fr": "SUV",
+      "en": "SUV",
+      "ar": "دفع رباعي"
+    }
+  },
+  "fuels": {
+    "diesel": {
+      "fr": "Diesel",
+      "en": "Diesel",
+      "ar": "ديزل"
+    },
+    "petrol": {
+      "fr": "Essence",
+      "en": "Petrol",
+      "ar": "بنزين"
+    }
+  },
+  "gearboxes": {
+    "manual": {
+      "fr": "Manuelle",
+      "en": "Manual",
+      "ar": "يدوية"
+    },
+    "auto": {
+      "fr": "Automatique",
+      "en": "Automatic",
+      "ar": "أوتوماتيكية"
+    }
+  },
+  "cars": [
+    {
+      "id": "suv-white",
+      "name": {
+        "fr": "SUV Premium 2.0",
+        "en": "Premium SUV 2.0",
+        "ar": "دفع رباعي فاخر 2.0"
+      },
+      "body": "suv",
+      "fuel": "petrol",
+      "gearbox": "auto",
+      "year": 2022,
+      "km": 41000,
+      "price": 245000,
+      "badge": "first",
+      "photo": "/photos/suv-white.webp"
+    },
+    {
+      "id": "hatch-white",
+      "name": {
+        "fr": "Compacte 1.6 TDI",
+        "en": "Compact 1.6 TDI",
+        "ar": "سيارة مدمجة 1.6"
+      },
+      "body": "city",
+      "fuel": "diesel",
+      "gearbox": "manual",
+      "year": 2019,
+      "km": 87000,
+      "price": 148000,
+      "badge": "first",
+      "photo": "/photos/hatch-white.webp"
+    },
+    {
+      "id": "sedan-black",
+      "name": {
+        "fr": "Grande berline 3.0",
+        "en": "Executive saloon 3.0",
+        "ar": "سيدان كبيرة 3.0"
+      },
+      "body": "sedan",
+      "fuel": "diesel",
+      "gearbox": "auto",
+      "year": 2018,
+      "km": 120000,
+      "price": 215000,
+      "badge": "promo",
+      "photo": "/photos/sedan-black.webp",
+      "was": 232000
+    },
+    {
+      "id": "city-blue",
+      "name": {
+        "fr": "Citadine Sport 1.6",
+        "en": "Sport city car 1.6",
+        "ar": "سيارة رياضية صغيرة 1.6"
+      },
+      "body": "city",
+      "fuel": "petrol",
+      "gearbox": "manual",
+      "year": 2017,
+      "km": 98000,
+      "price": 89000,
+      "badge": "promo",
+      "photo": "/photos/city-blue.webp",
+      "was": 96000
+    },
+    {
+      "id": "suv-city",
+      "name": {
+        "fr": "SUV urbain 1.5",
+        "en": "Urban SUV 1.5",
+        "ar": "دفع رباعي للمدينة 1.5"
+      },
+      "body": "suv",
+      "fuel": "diesel",
+      "gearbox": "manual",
+      "year": 2021,
+      "km": 68000,
+      "price": 172000,
+      "badge": "first",
+      "photo": "/photos/suv-city.webp"
+    },
+    {
+      "id": "sedan-white",
+      "name": {
+        "fr": "Berline élégance 2.2",
+        "en": "Elegance saloon 2.2",
+        "ar": "سيدان أنيقة 2.2"
+      },
+      "body": "sedan",
+      "fuel": "diesel",
+      "gearbox": "auto",
+      "year": 2017,
+      "km": 135000,
+      "price": 158000,
+      "badge": "arrival",
+      "photo": "/photos/sedan-white.webp"
+    },
+    {
+      "id": "hatch-sport",
+      "name": {
+        "fr": "Compacte GT 2.0",
+        "en": "GT compact 2.0",
+        "ar": "سيارة مدمجة رياضية 2.0"
+      },
+      "body": "city",
+      "fuel": "petrol",
+      "gearbox": "auto",
+      "year": 2023,
+      "km": 19000,
+      "price": 298000,
+      "badge": "arrival",
+      "photo": "/photos/hatch-sport.webp"
+    },
+    {
+      "id": "suv-red",
+      "name": {
+        "fr": "Crossover 1.6",
+        "en": "Crossover 1.6",
+        "ar": "كروس أوفر 1.6"
+      },
+      "body": "suv",
+      "fuel": "petrol",
+      "gearbox": "auto",
+      "year": 2024,
+      "km": 12000,
+      "price": 265000,
+      "badge": "arrival",
+      "photo": "/photos/suv-red.webp"
+    },
+    {
+      "id": "city-white",
+      "name": {
+        "fr": "Citadine 1.2",
+        "en": "City car 1.2",
+        "ar": "سيارة صغيرة 1.2"
+      },
+      "body": "city",
+      "fuel": "petrol",
+      "gearbox": "manual",
+      "year": 2016,
+      "km": 110000,
+      "price": 72000,
+      "badge": "first",
+      "photo": "/photos/city-white.webp"
+    }
+  ]
+}
